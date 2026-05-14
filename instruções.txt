@@ -1,0 +1,16 @@
+instale o python na maquina
+
+instale as biblhiotecas no cmd após instalar o python:
+	pip install ttkbootstrap pandas openpyxl fpdf2
+			ou 
+	py -m pip install ttkbootstrap pandas openpyxl fpdf2
+			ou
+	python -m pip install ttkbootstrap pandas openpyxl fpdf2
+
+
+pelo cmd vá ate a pasta onde voce descompactou esse arquivo 'projeto_marmitas'
+
+execute o arquivo main com o python:
+	py main.py
+	    ou
+	python main.py
